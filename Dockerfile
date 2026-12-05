@@ -3,7 +3,7 @@
 # the image itself contains no wallet, e-mail or secrets, so it can be public.
 FROM ubuntu:22.04
 
-ARG SRB_VERSION=3.8.4
+ARG SRB_VERSION=3.8.6
 # CA bundle for curl. Default is the distro bundle; on Clio's VM the build
 # overrides this with the egress-proxy CA (see PLAN.md build notes).
 ARG CURL_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt

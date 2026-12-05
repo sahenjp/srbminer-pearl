@@ -25,4 +25,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/sahenjp/srbminer-pearl:3.8.4
+          tags: ghcr.io/sahenjp/srbminer-pearl:3.8.6
